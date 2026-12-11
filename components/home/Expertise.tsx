@@ -15,12 +15,12 @@ export default function Expertise() {
           <div className="why-card" data-aos="zoom-in" data-aos-delay="0">
             <div className="why-card__icon">
               <svg viewBox="0 0 24 24" fill="none">
-                <circle cx="9" cy="7" r="3.5" stroke="currentColor" strokeWidth="1.6" />
-                <path d="M2.5 20c0-3.5 3-6 6.5-6s6.5 2.5 6.5 6M16 8a3 3 0 110 6M21.5 20c0-2.8-2-5-4.5-5.8" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+                <circle cx="12" cy="7.5" r="3.5" stroke="currentColor" strokeWidth="1.6" />
+                <path d="M5.5 20c0-3.5 3-6 6.5-6s6.5 2.5 6.5 6" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
               </svg>
             </div>
-            <h3>Experienced Team</h3>
-            <p>Senior engineers and designers with 8+ years building production software.</p>
+            <h3>Experienced Developer</h3>
+            <p>A senior developer with 8+ years building production software.</p>
           </div>
           <div className="why-card" data-aos="zoom-in" data-aos-delay="60">
             <div className="why-card__icon">

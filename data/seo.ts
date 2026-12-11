@@ -17,7 +17,7 @@ export interface PageSeo {
 
 export const SEO = {
   "/": {
-    "title": "Shopify & WordPress Development Agency | Dev Logic Studio",
+    "title": "Shopify & WordPress Development Studio | Dev Logic Studio",
     "description": "Dev Logic Studio builds Shopify stores, WordPress sites and custom web apps that help businesses grow. Developer-led, 8+ years of experience. Get a free quote.",
     "canonical": "https://devlogicstudio.com/",
     "ogDescription": "Websites, online stores and custom web apps built by a developer-led studio with 8+ years of experience.",
@@ -948,7 +948,7 @@ export const SEO = {
               "name": "Can you design and build the website?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, and that's where we're strongest. Having the same team design and develop means fewer surprises and a final site that matches the design."
+                "text": "Yes, and that's where we're strongest. Having design and development in the same hands means fewer surprises and a final site that matches the design."
               }
             },
             {

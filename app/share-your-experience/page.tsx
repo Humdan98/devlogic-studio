@@ -82,8 +82,7 @@ export default function ShareYourExperience() {
             <div className="contact__info" data-aos="fade-up">
               <h2 className="svc-contact__title">Thank you for taking a moment</h2>
               <p className="section-sub section-sub--left">
-                Most of our work comes from people who heard about us from someone else. A short, honest testimonial
-                from you is one of the most helpful things for a small studio like ours.
+                A short, honest testimonial from you is one of the most helpful things for a small studio like ours.
               </p>
               <ul className="contact__details">
                 {POINTS.map((p) => (

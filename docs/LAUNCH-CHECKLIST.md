@@ -48,7 +48,9 @@ Testimonial page (`/share-your-experience/`, private link only):
 - [ ] Nothing from the test appears on the website (testimonials are only published manually)
 
 ## 4. Before switching the domain
-- [ ] Apply the privacy-policy updates in `docs/PRIVACY-UPDATES.md` (hosting, fonts, browser storage, testimonial form) and bump "Last updated".
+- [x] Apply the privacy-policy updates in `docs/PRIVACY-UPDATES.md` (hosting, fonts, browser storage, testimonial form) and bump "Last updated". Done 11 Dec 2026.
+- [ ] After deploying: `/index.html` and `/services/index.html` return a 308 redirect to `/` and `/services/`.
+- [ ] After deploying: `/share-your-experience/` response includes the `X-Robots-Tag: noindex, nofollow` header (`/share-your-experience` redirects to it).
 - [ ] Optional: run Lighthouse on the preview and compare with the live site.
 - [ ] Decide what happens to the old GitHub Pages site after the move (keep the repo as an archive; don't delete it).
 

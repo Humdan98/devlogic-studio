@@ -1,8 +1,7 @@
-# Privacy policy: statements to update before launch
+# Privacy policy: updates for Dev Logic Studio 2.0
 
-The privacy text in `components/legal/PrivacyContent.tsx` is unchanged from the live site.
-Three statements will be inaccurate, and one new section is needed for Dev Logic Studio 2.0. Nothing below has been applied yet;
-change them once the hosting decision is final, then update the "Last updated" date.
+**Status: applied on 11 December 2026** in `components/legal/PrivacyContent.tsx` (all four items below,
+"Last updated" set to 11 December 2026). This file is kept as a record of what changed and why.
 
 ## 1. Hosting (needs updating if the site moves to Vercel)
 

@@ -660,7 +660,7 @@ export const SERVICES: Service[] = [
       ],
       [
         "Can you design and build the website?",
-        "Yes, and that's where we're strongest. Having the same team design and develop means fewer surprises and a final site that matches the design."
+        "Yes, and that's where we're strongest. Having design and development in the same hands means fewer surprises and a final site that matches the design."
       ],
       [
         "How many revisions are included?",
@@ -717,7 +717,7 @@ export const SERVICES: Service[] = [
     "image": "maitainence.webp",
     "imageAlt": "Server room representing website hosting and maintenance",
     "h1Html": "Keep your website fast, secure and <em>online</em>",
-    "lead": "We look after your website so you don't have to. Updates, backups, security, bug fixes and small changes, all handled by people who actually know how your site is built.",
+    "lead": "We look after your website so you don't have to. Updates, backups, security, bug fixes and small changes, all handled by a developer who actually knows how your site is built.",
     "stats": [
       [
         "24/7",
